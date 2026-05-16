@@ -1,0 +1,11 @@
+name = input("Enter Name: ")
+course = input("Enter Course: ")
+place = input("Enter Place: ")
+
+print("\n-------------------")
+print("COLLEGE ID CARD")
+print("-------------------")
+print("Name   :", name)
+print("Course :", course)
+print("Place  :", place)
+print("-------------------")

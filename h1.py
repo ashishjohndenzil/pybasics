@@ -1,0 +1,12 @@
+name = input("Enter Name: ")
+age = input("Enter Age: ")
+address = input("Enter Address: ")
+pin = input("Enter PIN: ")
+phone = input("Enter Phone Number: ")
+
+print("\n----- BIODATA -----")
+print("Name :", name)
+print("Age :", age)
+print("Address :", address)
+print("PIN :", pin)
+print("Phone Number :", phone)
